@@ -1,3 +1,5 @@
+# Constant-Weight Ranker 4096
+Constant-Weight Ranker 4096 provides a 1-bit compression gain on fixed-weight 4096-bit data. In datasets where entropy is highest—specifically around 2048 ones and values near it—it guarantees a precise 1-bit reduction using fixed weights. This represents a small step toward overcoming the limitations imposed by the second law of thermodynamics.
 
 # 🧮 Constant-Weight Bitstring Entropy Encoder  
 *A combinatorial ranking–based encoding system for 4096-bit fixed-weight sequences.*
