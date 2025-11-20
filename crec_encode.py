@@ -1,5 +1,5 @@
     """
-    https://github.com/piyxu/CWR-4096/blob/main/LICENSE
+    https://github.com/piyxu/CWR-4096/
     """
 import sys
 import random
