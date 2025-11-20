@@ -1,3 +1,6 @@
+    """
+    https://github.com/piyxu/CWR-4096/blob/main/LICENSE
+    """
 import sys
 import random
 from math import comb
