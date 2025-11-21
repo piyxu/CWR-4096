@@ -1,4 +1,6 @@
 """
+LICENSE MIT
+Copyright (c) 2025 Piyxu
 https://github.com/piyxu/CWR-4096/
 """
 import sys
