@@ -184,7 +184,7 @@ Outputs:
 
 - `orjinal.txt`
 - `encode.txt`
-- `rapor.txt`
+- `report.txt`
 
 ## Decode
 
@@ -195,7 +195,7 @@ python crec_decode.py
 Outputs:
 
 - `decode.txt`
-- `decode_rapor.txt`
+- `decode_report.txt`
 
 Decoder verifies:
 
