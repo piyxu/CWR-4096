@@ -216,5 +216,5 @@ This system demonstrates:
 - Fully reversible encode/decode pipeline  
 
 COPYRIGHT (( M.E.) (PIYXU 2025))
-https://github.com/piyxu/CREC
+https://github.com/piyxu/CWR-4096
 
